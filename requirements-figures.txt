@@ -1,0 +1,4 @@
+# Optional Python 3.13 plotting environment for figure jobs 2, 4 and 6.
+numpy==2.3.5
+matplotlib==3.10.6
+pymupdf==2.2
