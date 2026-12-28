@@ -1,0 +1,12 @@
+\setlength{\tabcolsep}{6pt}
+\adjustbox{max width=\linewidth}{\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Dataset & Protocol & Independent Top-1 (\%) & $\Delta_{\rm real}$ & $\Delta_{\rm ind}$ & QDG [95\% CI] \\ \midrule
+THINGS-EEG2 & Balanced-Hard & $25.00\to 25.00$ & $+0.88$ & $0.00$ & $+0.88$ $[0.67, 1.10]$ \\
+THINGS-EEG2 & Target-Hard & $22.09\to 22.91$ & $+1.81$ & $+0.82$ & $+0.99$ $[0.78, 1.20]$ \\
+Alljoined-1.6M & Balanced-Hard & $25.00\to 25.00$ & $-0.01$ & $0.00$ & $-0.01$ $[-0.17, 0.15]$ \\
+Alljoined-1.6M & Target-Hard & $22.11\to 22.40$ & $+0.29$ & $+0.29$ & $0.00$ $[-0.35, 0.28]$ \\
+ORHA & Balanced-Hard & $25.00\to 25.00$ & $-0.04$ & $0.00$ & $-0.04$ $[-0.24, 0.15]$ \\
+ORHA & Target-Hard & $22.21\to 22.75$ & $+0.61$ & $+0.54$ & $+0.07$ $[-0.36, 0.48]$ \\
+\bottomrule
+\end{tabular}}

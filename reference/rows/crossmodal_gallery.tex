@@ -1,0 +1,26 @@
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+\multicolumn{7}{@{}l}{\textbf{(a) Gallery-only Top-1 (\%)}} \\
+Dataset & $K$ & Random & TH & BH & Matched TH & Matched BH \\ \midrule
+COCO 2017 val & 4 & 25.14 & 48.34 & 25.00 & 73.22 & 25.00 \\
+COCO 2017 val & 8 & 12.38 & 36.28 & 12.50 & 62.14 & 12.50 \\
+Flickr30k & 4 & 24.50 & 58.10 & 25.00 & 80.70 & 25.00 \\
+Flickr30k & 8 & 12.47 & 48.00 & 12.50 & 76.00 & 12.50 \\
+Flickr8k Audio & 4 & 24.69 & 48.00 & 25.00 & 77.70 & 25.00 \\
+Flickr8k Audio & 8 & 12.75 & 35.10 & 12.50 & 70.20 & 12.50 \\
+\bottomrule\end{tabular*}
+\par\medskip
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+\multicolumn{6}{@{}l}{\textbf{(b) Matched target frequencies}} \\
+Dataset & $K$ & Target TV & Similarity & Protocol gap (pp) & Gap change [95\% CI] (pp) \\ \midrule
+COCO 2017 val & 4 & $0.2771\to0.0000$ & 0.4676 / 0.7089 & $-3.99\to+35.75$ & +39.74 [+39.03, +40.43] \\
+COCO 2017 val & 8 & $0.2759\to0.0000$ & 0.4677 / 0.6746 & $-7.28\to+35.45$ & +42.72 [+42.06, +43.39] \\
+Flickr30k & 4 & $0.2800\to0.0000$ & 0.4857 / 0.6826 & $-2.94\to+40.65$ & +43.60 [+42.16, +45.00] \\
+Flickr30k & 8 & $0.3008\to0.0000$ & 0.4867 / 0.6469 & $-6.04\to+42.87$ & +48.92 [+47.52, +50.28] \\
+Flickr8k Audio & 4 & $0.2838\to0.0000$ & 0.5165 / 0.7274 & $-4.03\to+36.77$ & +40.81 [+39.52, +42.05] \\
+Flickr8k Audio & 8 & $0.3014\to0.0000$ & 0.5172 / 0.6950 & $-6.51\to+37.23$ & +43.74 [+42.52, +44.91] \\
+\bottomrule\end{tabular*}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize TV is total variation of the target marginals. The gap is TH minus BH.}

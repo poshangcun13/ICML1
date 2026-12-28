@@ -1,0 +1,26 @@
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+\multicolumn{6}{@{}l}{\textbf{(a) Matched $S$ and scores per model}} \\
+Dataset & $K$ & Candidate scores & Gallery error (pp) & Total BEE (pp) & Scoring time (ms) \\ \midrule
+COCO 2017 val & 4 & 2,048 & $0.755\to0.983$ & $6.247\to5.385$ & $2.37\to6.40$ \\
+COCO 2017 val & 8 & 4,096 & $1.128\to1.196$ & $5.677\to4.828$ & $3.65\to8.23$ \\
+Flickr30k & 4 & 2,048 & $0.662\to0.826$ & $4.797\to4.003$ & $1.89\to8.59$ \\
+Flickr30k & 8 & 4,096 & $0.938\to0.947$ & $4.102\to3.340$ & $3.12\to7.21$ \\
+Flickr8k Audio & 4 & 2,048 & $0.832\to1.072$ & $5.797\to4.720$ & $2.05\to5.39$ \\
+Flickr8k Audio & 8 & 4,096 & $1.094\to1.077$ & $4.697\to4.035$ & $3.28\to6.62$ \\
+\bottomrule\end{tabular*}
+\par\medskip
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+\multicolumn{7}{@{}l}{\textbf{(b) Construction and search per pool}} \\
+Dataset & $K$ & Shared bank (s) & Original SH (s) & Previous (s) & Capped (s) & Search (s) \\ \midrule
+COCO 2017 val & 4 & 3.33 & 0.29 & 5.21 & 13.63 & 313.23 \\
+COCO 2017 val & 8 & 3.02 & 0.88 & 4.26 & 48.32 & 555.67 \\
+Flickr30k & 4 & 3.44 & 0.33 & 4.85 & 16.35 & 862.00 \\
+Flickr30k & 8 & 3.01 & 1.10 & 3.57 & 39.74 & 505.55 \\
+Flickr8k Audio & 4 & 3.59 & 0.38 & 4.60 & 15.10 & 319.42 \\
+Flickr8k Audio & 8 & 3.19 & 1.15 & 4.04 & 60.73 & 426.37 \\
+\bottomrule\end{tabular*}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize Encoding time excluded from replay.}

@@ -1,0 +1,87 @@
+{
+  "model": "NICE-BASE independent within-subject reproduction",
+  "subjects": [
+    1,
+    2,
+    3
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "n_fits": 9,
+  "concept_split_seed": 20261126,
+  "gallery_only": {
+    "Hard-10": 0.85,
+    "Balanced-10": 0.1
+  },
+  "participant_ci": "12000 paired participant bootstrap draws after averaging seeds",
+  "metrics": {
+    "Hard-10": {
+      "original": 0.13770833333333332,
+      "with_prior": 0.7034027777777778,
+      "effect": {
+        "mean": 0.5656944444444445,
+        "participant_ci95": [
+          0.5637083333333334,
+          0.5687291666666666
+        ],
+        "participant_sd": 0.002669621843452131,
+        "participant_min": 0.5637083333333334,
+        "participant_max": 0.5687291666666666,
+        "positive_participants": 3,
+        "negative_participants": 0,
+        "sign_test_two_sided": 0.25
+      },
+      "per_seed_macro_delta": {
+        "0": 0.5622708333333333,
+        "1": 0.5662708333333334,
+        "2": 0.5685416666666666
+      },
+      "min_fit_delta": 0.5570625,
+      "max_fit_delta": 0.57225,
+      "positive_fits": 9,
+      "negative_fits": 0
+    },
+    "Balanced-10": {
+      "original": 0.20709166666666676,
+      "with_prior": 0.1346340277777778,
+      "effect": {
+        "mean": -0.07245763888888888,
+        "participant_ci95": [
+          -0.08096875,
+          -0.06361458333333334
+        ],
+        "participant_sd": 0.008681844015487682,
+        "participant_min": -0.08096875,
+        "participant_max": -0.06361458333333334,
+        "positive_participants": 0,
+        "negative_participants": 3,
+        "sign_test_two_sided": 0.25
+      },
+      "per_seed_macro_delta": {
+        "0": -0.06935833333333334,
+        "1": -0.07298333333333333,
+        "2": -0.07503125
+      },
+      "min_fit_delta": -0.08199375,
+      "max_fit_delta": -0.05941875,
+      "positive_fits": 0,
+      "negative_fits": 9
+    }
+  },
+  "contrast": {
+    "mean": 0.6381520833333334,
+    "participant_ci95": [
+      0.6282604166666668,
+      0.6496979166666667
+    ],
+    "participant_sd": 0.010814055764759686,
+    "participant_min": 0.6282604166666668,
+    "participant_max": 0.6496979166666667,
+    "positive_participants": 3,
+    "negative_participants": 0,
+    "sign_test_two_sided": 0.25
+  }
+}

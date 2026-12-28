@@ -1,0 +1,26 @@
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+\multicolumn{5}{@{}l}{\textbf{(a) Mean model Top-1 (\%)}} \\
+Dataset & $K$ & TH & BH & Protocol gap (pp) \\ \midrule
+COCO 2017 val & 4 & $76.95\to66.00$ & $79.69\to49.69$ & $-2.74\to+16.31$ \\
+COCO 2017 val & 8 & $69.84\to65.85$ & $74.20\to44.50$ & $-4.35\to+21.35$ \\
+Flickr30k & 4 & $86.83\to77.94$ & $89.46\to54.12$ & $-2.62\to+23.82$ \\
+Flickr30k & 8 & $81.45\to81.35$ & $86.56\to51.81$ & $-5.11\to+29.54$ \\
+Flickr8k Audio & 4 & $69.37\to62.91$ & $71.42\to46.55$ & $-2.05\to+16.36$ \\
+Flickr8k Audio & 8 & $61.74\to60.18$ & $65.64\to41.50$ & $-3.89\to+18.68$ \\
+\bottomrule\end{tabular*}
+\par\medskip
+\adjustbox{max width=\linewidth}{\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+\multicolumn{8}{@{}l}{\textbf{(b) Frozen models Top-1 (\%, TH / BH)}} \\
+Dataset & $K$ & CLIP B/32 & CLIP B/16 & SigLIP & MobileCLIP2 & Wav2CLIP & Kendall $\tau$ \\ \midrule
+COCO 2017 val & 4 & 71.41 / 75.36 & 74.05 / 76.69 & 82.33 / 84.03 & 80.03 / 82.68 & -- & 1.000 \\
+COCO 2017 val & 8 & 63.15 / 68.96 & 66.08 / 70.54 & 76.51 / 79.53 & 73.64 / 77.76 & -- & 1.000 \\
+Flickr30k & 4 & 83.48 / 86.53 & 85.44 / 88.00 & 90.14 / 92.25 & 88.28 / 91.05 & -- & 1.000 \\
+Flickr30k & 8 & 76.64 / 82.74 & 79.72 / 84.85 & 86.42 / 90.29 & 83.04 / 88.38 & -- & 1.000 \\
+Flickr8k Audio & 4 & 75.92 / 79.12 & 78.68 / 80.66 & 86.34 / 87.96 & 81.98 / 84.75 & 23.92 / 24.61 & 1.000 \\
+Flickr8k Audio & 8 & 68.18 / 74.02 & 71.68 / 75.95 & 81.72 / 84.78 & 75.74 / 80.70 & 11.40 / 12.72 & 1.000 \\
+\bottomrule\end{tabular}}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize Equal model weights. Dashes mark unavailable tasks.}

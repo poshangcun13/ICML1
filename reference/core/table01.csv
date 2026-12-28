@@ -1,0 +1,7 @@
+pool,space,target_pct,balanced_pct
+Shared,DreamSim,57.00000000000001,12.5
+Shared,DINO-base,55.00000000000001,12.5
+Shared,CLIP,32.50000000000001,12.5
+ORHA,DreamSim,25.0,12.5
+ORHA,DINO-base,32.8125,12.5
+ORHA,CLIP,26.5625,12.5

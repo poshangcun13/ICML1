@@ -1,0 +1,145 @@
+cohort,K,protocol,participants,model,BEE_pp,is_max,source
+THINGS-EEG2,4,Uniform $N$-way,10,AlignVis (NICE + DreamSim),5.614402152396115,False,E014
+THINGS-EEG2,4,Uniform $N$-way,10,ViEEG + RN50,5.70123149093048,False,E014
+THINGS-EEG2,4,Uniform $N$-way,10,UBP (RN50),5.765197957625372,True,E014
+THINGS-EEG2,4,Uniform $N$-way,10,AVDE retrieval (LaBraM),5.137054563936691,False,E014
+THINGS-EEG2,4,Uniform $N$-way,10,NeuroBridge,5.575409780045442,False,E014
+THINGS-EEG2,4,Uniform $N$-way,10,EEGNet,4.502272478898109,False,E014
+THINGS-EEG2,4,Uniform $N$-way,10,ShallowConvNet,3.72435547717819,False,E014
+THINGS-EEG2,4,Uniform $N$-way,10,DeepConvNet,5.180870959372892,False,E014
+THINGS-EEG2,4,Target-Hard,10,AlignVis (NICE + DreamSim),7.872071150683152,False,E014
+THINGS-EEG2,4,Target-Hard,10,ViEEG + RN50,7.811156669941507,False,E014
+THINGS-EEG2,4,Target-Hard,10,UBP (RN50),7.696529279889846,False,E014
+THINGS-EEG2,4,Target-Hard,10,AVDE retrieval (LaBraM),6.5921562866811,False,E014
+THINGS-EEG2,4,Target-Hard,10,NeuroBridge,8.16164769386795,True,E014
+THINGS-EEG2,4,Target-Hard,10,EEGNet,6.147752630892845,False,E014
+THINGS-EEG2,4,Target-Hard,10,ShallowConvNet,5.50793475454939,False,E014
+THINGS-EEG2,4,Target-Hard,10,DeepConvNet,6.6641983944528045,False,E014
+THINGS-EEG2,4,Coverage-maximin,10,AlignVis (NICE + DreamSim),5.5513080250279945,False,E014
+THINGS-EEG2,4,Coverage-maximin,10,ViEEG + RN50,5.383872792452579,False,E014
+THINGS-EEG2,4,Coverage-maximin,10,UBP (RN50),5.278465032180424,False,E014
+THINGS-EEG2,4,Coverage-maximin,10,AVDE retrieval (LaBraM),4.667542769424739,False,E014
+THINGS-EEG2,4,Coverage-maximin,10,NeuroBridge,5.562823578481934,True,E014
+THINGS-EEG2,4,Coverage-maximin,10,EEGNet,4.395368328724981,False,E014
+THINGS-EEG2,4,Coverage-maximin,10,ShallowConvNet,3.830641224025138,False,E014
+THINGS-EEG2,4,Coverage-maximin,10,DeepConvNet,4.872884990153349,False,E014
+Alljoined-1.6M,4,Uniform $N$-way,10,AlignVis (NICE + DreamSim),5.397897504143553,False,E017
+Alljoined-1.6M,4,Uniform $N$-way,10,ViEEG + RN50,5.536299540247859,True,E017
+Alljoined-1.6M,4,Uniform $N$-way,10,UBP (RN50),4.78538208419733,False,E017
+Alljoined-1.6M,4,Uniform $N$-way,10,AVDE retrieval (LaBraM),4.124581375693307,False,E017
+Alljoined-1.6M,4,Uniform $N$-way,10,NeuroBridge,5.49987607926857,False,E017
+Alljoined-1.6M,4,Uniform $N$-way,10,EEGNet,3.623155195787765,False,E017
+Alljoined-1.6M,4,Uniform $N$-way,10,ShallowConvNet,3.682909949729659,False,E017
+Alljoined-1.6M,4,Uniform $N$-way,10,DeepConvNet,3.67280585062197,False,E017
+Alljoined-1.6M,4,Target-Hard,10,AlignVis (NICE + DreamSim),6.641456462135562,False,E017
+Alljoined-1.6M,4,Target-Hard,10,ViEEG + RN50,6.745279626628936,False,E017
+Alljoined-1.6M,4,Target-Hard,10,UBP (RN50),6.291581615771219,False,E017
+Alljoined-1.6M,4,Target-Hard,10,AVDE retrieval (LaBraM),5.853618748463722,False,E017
+Alljoined-1.6M,4,Target-Hard,10,NeuroBridge,6.80717355123991,True,E017
+Alljoined-1.6M,4,Target-Hard,10,EEGNet,5.350184030075433,False,E017
+Alljoined-1.6M,4,Target-Hard,10,ShallowConvNet,5.50598506583755,False,E017
+Alljoined-1.6M,4,Target-Hard,10,DeepConvNet,5.343550025889868,False,E017
+Alljoined-1.6M,4,Coverage-maximin,10,AlignVis (NICE + DreamSim),5.007377297667815,False,E017
+Alljoined-1.6M,4,Coverage-maximin,10,ViEEG + RN50,5.027444412050454,True,E017
+Alljoined-1.6M,4,Coverage-maximin,10,UBP (RN50),4.503336897792093,False,E017
+Alljoined-1.6M,4,Coverage-maximin,10,AVDE retrieval (LaBraM),4.045901430453113,False,E017
+Alljoined-1.6M,4,Coverage-maximin,10,NeuroBridge,4.981249801649825,False,E017
+Alljoined-1.6M,4,Coverage-maximin,10,EEGNet,3.6731962979379458,False,E017
+Alljoined-1.6M,4,Coverage-maximin,10,ShallowConvNet,3.851694939206032,False,E017
+Alljoined-1.6M,4,Coverage-maximin,10,DeepConvNet,3.736120822546655,False,E017
+ORHA,4,Uniform $N$-way,41,AlignVis (NICE + DreamSim),4.74677765490287,False,E031
+ORHA,4,Uniform $N$-way,41,ViEEG + RN50,5.116597269763479,True,E031
+ORHA,4,Uniform $N$-way,41,UBP (RN50),4.678760334082555,False,E031
+ORHA,4,Uniform $N$-way,41,AVDE retrieval (LaBraM),4.29831771040393,False,E031
+ORHA,4,Uniform $N$-way,41,NeuroBridge,5.027731232980863,False,E031
+ORHA,4,Uniform $N$-way,41,EEGNet,4.102223318374908,False,E031
+ORHA,4,Uniform $N$-way,41,ShallowConvNet,4.081623927886562,False,E031
+ORHA,4,Uniform $N$-way,41,DeepConvNet,3.991369293818882,False,E031
+ORHA,4,Target-Hard,41,AlignVis (NICE + DreamSim),5.789126788793072,False,E031
+ORHA,4,Target-Hard,41,ViEEG + RN50,6.094340241396811,True,E031
+ORHA,4,Target-Hard,41,UBP (RN50),5.769098412882942,False,E031
+ORHA,4,Target-Hard,41,AVDE retrieval (LaBraM),5.412600295532275,False,E031
+ORHA,4,Target-Hard,41,NeuroBridge,5.981448136190715,False,E031
+ORHA,4,Target-Hard,41,EEGNet,5.16216458707097,False,E031
+ORHA,4,Target-Hard,41,ShallowConvNet,5.539892827678551,False,E031
+ORHA,4,Target-Hard,41,DeepConvNet,5.224189225264526,False,E031
+ORHA,4,Coverage-maximin,41,AlignVis (NICE + DreamSim),4.857421803067714,False,E031
+ORHA,4,Coverage-maximin,41,ViEEG + RN50,5.101397620403703,True,E031
+ORHA,4,Coverage-maximin,41,UBP (RN50),4.783681526756619,False,E031
+ORHA,4,Coverage-maximin,41,AVDE retrieval (LaBraM),4.477446551292433,False,E031
+ORHA,4,Coverage-maximin,41,NeuroBridge,4.879223627594189,False,E031
+ORHA,4,Coverage-maximin,41,EEGNet,4.320911700335059,False,E031
+ORHA,4,Coverage-maximin,41,ShallowConvNet,4.5248190056513895,False,E031
+ORHA,4,Coverage-maximin,41,DeepConvNet,4.334933429676692,False,E031
+THINGS-EEG2,8,Uniform $N$-way,10,AlignVis (NICE + DreamSim),6.1700303208223275,False,E015
+THINGS-EEG2,8,Uniform $N$-way,10,ViEEG + RN50,5.994476836207055,False,E015
+THINGS-EEG2,8,Uniform $N$-way,10,UBP (RN50),5.789362444911192,False,E015
+THINGS-EEG2,8,Uniform $N$-way,10,AVDE retrieval (LaBraM),4.625821800854569,False,E015
+THINGS-EEG2,8,Uniform $N$-way,10,NeuroBridge,6.203767490477934,True,E015
+THINGS-EEG2,8,Uniform $N$-way,10,EEGNet,3.8538062316590924,False,E015
+THINGS-EEG2,8,Uniform $N$-way,10,ShallowConvNet,3.0033223520105183,False,E015
+THINGS-EEG2,8,Uniform $N$-way,10,DeepConvNet,4.743748387594978,False,E015
+THINGS-EEG2,8,Target-Hard,10,AlignVis (NICE + DreamSim),6.95386757701468,False,E015
+THINGS-EEG2,8,Target-Hard,10,ViEEG + RN50,6.708554071008466,False,E015
+THINGS-EEG2,8,Target-Hard,10,UBP (RN50),6.086728142255671,False,E015
+THINGS-EEG2,8,Target-Hard,10,AVDE retrieval (LaBraM),5.079400170966843,False,E015
+THINGS-EEG2,8,Target-Hard,10,NeuroBridge,7.35924799292386,True,E015
+THINGS-EEG2,8,Target-Hard,10,EEGNet,4.955861812120356,False,E015
+THINGS-EEG2,8,Target-Hard,10,ShallowConvNet,4.1614662479772875,False,E015
+THINGS-EEG2,8,Target-Hard,10,DeepConvNet,5.280115527348291,False,E015
+THINGS-EEG2,8,Coverage-maximin,10,AlignVis (NICE + DreamSim),6.016809744292269,False,E015
+THINGS-EEG2,8,Coverage-maximin,10,ViEEG + RN50,5.614392074519105,False,E015
+THINGS-EEG2,8,Coverage-maximin,10,UBP (RN50),5.269842338725452,False,E015
+THINGS-EEG2,8,Coverage-maximin,10,AVDE retrieval (LaBraM),4.310117148272105,False,E015
+THINGS-EEG2,8,Coverage-maximin,10,NeuroBridge,6.0561725391057335,True,E015
+THINGS-EEG2,8,Coverage-maximin,10,EEGNet,3.811376872317168,False,E015
+THINGS-EEG2,8,Coverage-maximin,10,ShallowConvNet,3.1692376302676046,False,E015
+THINGS-EEG2,8,Coverage-maximin,10,DeepConvNet,4.521343388324855,False,E015
+Alljoined-1.6M,8,Uniform $N$-way,10,AlignVis (NICE + DreamSim),4.618436485947288,False,E018
+Alljoined-1.6M,8,Uniform $N$-way,10,ViEEG + RN50,4.760287556843925,True,E018
+Alljoined-1.6M,8,Uniform $N$-way,10,UBP (RN50),3.8925866316378785,False,E018
+Alljoined-1.6M,8,Uniform $N$-way,10,AVDE retrieval (LaBraM),3.2901173933625816,False,E018
+Alljoined-1.6M,8,Uniform $N$-way,10,NeuroBridge,4.638271008711307,False,E018
+Alljoined-1.6M,8,Uniform $N$-way,10,EEGNet,2.8909867655285857,False,E018
+Alljoined-1.6M,8,Uniform $N$-way,10,ShallowConvNet,2.9285074376361155,False,E018
+Alljoined-1.6M,8,Uniform $N$-way,10,DeepConvNet,2.904603919334605,False,E018
+Alljoined-1.6M,8,Target-Hard,10,AlignVis (NICE + DreamSim),4.81792213693269,False,E018
+Alljoined-1.6M,8,Target-Hard,10,ViEEG + RN50,4.948336145491031,True,E018
+Alljoined-1.6M,8,Target-Hard,10,UBP (RN50),4.454621198366706,False,E018
+Alljoined-1.6M,8,Target-Hard,10,AVDE retrieval (LaBraM),4.262141237044876,False,E018
+Alljoined-1.6M,8,Target-Hard,10,NeuroBridge,4.880599068246713,False,E018
+Alljoined-1.6M,8,Target-Hard,10,EEGNet,3.9165702614743587,False,E018
+Alljoined-1.6M,8,Target-Hard,10,ShallowConvNet,4.133115042870268,False,E018
+Alljoined-1.6M,8,Target-Hard,10,DeepConvNet,4.00721982593347,False,E018
+Alljoined-1.6M,8,Coverage-maximin,10,AlignVis (NICE + DreamSim),4.393491934062946,False,E018
+Alljoined-1.6M,8,Coverage-maximin,10,ViEEG + RN50,4.434799548874965,True,E018
+Alljoined-1.6M,8,Coverage-maximin,10,UBP (RN50),3.7886495889847485,False,E018
+Alljoined-1.6M,8,Coverage-maximin,10,AVDE retrieval (LaBraM),3.3143846557217733,False,E018
+Alljoined-1.6M,8,Coverage-maximin,10,NeuroBridge,4.338496207086719,False,E018
+Alljoined-1.6M,8,Coverage-maximin,10,EEGNet,3.057335297684593,False,E018
+Alljoined-1.6M,8,Coverage-maximin,10,ShallowConvNet,3.135876484203876,False,E018
+Alljoined-1.6M,8,Coverage-maximin,10,DeepConvNet,3.0672438070873373,False,E018
+ORHA,8,Uniform $N$-way,41,AlignVis (NICE + DreamSim),4.101922455234294,False,E032
+ORHA,8,Uniform $N$-way,41,ViEEG + RN50,4.456306085462513,True,E032
+ORHA,8,Uniform $N$-way,41,UBP (RN50),3.995558228140687,False,E032
+ORHA,8,Uniform $N$-way,41,AVDE retrieval (LaBraM),3.6049091951518912,False,E032
+ORHA,8,Uniform $N$-way,41,NeuroBridge,4.3197878732857715,False,E032
+ORHA,8,Uniform $N$-way,41,EEGNet,3.4786613910456836,False,E032
+ORHA,8,Uniform $N$-way,41,ShallowConvNet,3.4611292551487414,False,E032
+ORHA,8,Uniform $N$-way,41,DeepConvNet,3.4249396209374865,False,E032
+ORHA,8,Target-Hard,41,AlignVis (NICE + DreamSim),4.299544608695831,False,E032
+ORHA,8,Target-Hard,41,ViEEG + RN50,4.710027875434492,True,E032
+ORHA,8,Target-Hard,41,UBP (RN50),4.299308884272842,False,E032
+ORHA,8,Target-Hard,41,AVDE retrieval (LaBraM),3.9373380469579597,False,E032
+ORHA,8,Target-Hard,41,NeuroBridge,4.523848046489136,False,E032
+ORHA,8,Target-Hard,41,EEGNet,3.8826545309872484,False,E032
+ORHA,8,Target-Hard,41,ShallowConvNet,4.103904938382367,False,E032
+ORHA,8,Target-Hard,41,DeepConvNet,3.9872453259589427,False,E032
+ORHA,8,Coverage-maximin,41,AlignVis (NICE + DreamSim),4.033267629266845,False,E032
+ORHA,8,Coverage-maximin,41,ViEEG + RN50,4.369261963713441,True,E032
+ORHA,8,Coverage-maximin,41,UBP (RN50),3.9151646771618664,False,E032
+ORHA,8,Coverage-maximin,41,AVDE retrieval (LaBraM),3.518420512386537,False,E032
+ORHA,8,Coverage-maximin,41,NeuroBridge,4.198814955404778,False,E032
+ORHA,8,Coverage-maximin,41,EEGNet,3.4263478038534285,False,E032
+ORHA,8,Coverage-maximin,41,ShallowConvNet,3.4458549730453742,False,E032
+ORHA,8,Coverage-maximin,41,DeepConvNet,3.4166044988685105,False,E032

@@ -1,0 +1,35 @@
+{
+  "research/rsvp_benchmark/results/gallery_intervention_v2/alljoined/uniform": {
+    "study": "alljoined",
+    "backbone": "alignvis",
+    "density": "cosine",
+    "seeds": [
+      20261123,
+      20261124
+    ],
+    "objective": "uniform",
+    "initialize_joint": "research/rsvp_benchmark/results/decoupled_joint_alljoined_v1/uniform"
+  },
+  "research/rsvp_benchmark/results/gallery_intervention_v2/orha/uniform": {
+    "study": "orha",
+    "backbone": "alignvis",
+    "density": "cosine",
+    "seeds": [
+      20261123,
+      20261124
+    ],
+    "objective": "uniform",
+    "initialize_joint": "research/rsvp_benchmark/results/decoupled_joint_orha_v1/uniform"
+  },
+  "research/rsvp_benchmark/results/gallery_repeat_control_v2/orha/uniform-no-repeats": {
+    "study": "orha",
+    "backbone": "alignvis",
+    "density": "cosine",
+    "seeds": [
+      20261123,
+      20261124
+    ],
+    "objective": "uniform",
+    "initialize_joint": "research/rsvp_benchmark/results/decoupled_joint_orha_v1/uniform"
+  }
+}

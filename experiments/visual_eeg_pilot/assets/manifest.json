@@ -1,0 +1,14 @@
+[
+  {
+    "file": "ViT-H-14_features_test.pt",
+    "bytes": 1639587,
+    "sha256": "2d772e733ae9afe01f60547c38f0026a094347aa56fefd77cf375cf53667cdc9",
+    "source": "https://huggingface.co/datasets/LidongYang/EEG_Image_decode/resolve/main/ViT-H-14_features_test.pt"
+  },
+  {
+    "file": "ViT-H-14_features_train.pt",
+    "bytes": 74523815,
+    "sha256": "b8156300f59d058600fc9a2c9e1586c5fbd4a113f236031acc64c6511d56b432",
+    "source": "https://huggingface.co/datasets/LidongYang/EEG_Image_decode/resolve/main/ViT-H-14_features_train.pt"
+  }
+]

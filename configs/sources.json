@@ -1,0 +1,38 @@
+{
+  "Visual_EEG_frontier_lite/author_AlignVis": [
+    "NonaRjb/AlignVis",
+    "da895d4c9ef9a41f81bb46750d8298462fdd9d36"
+  ],
+  "ViEEG_ICML2026_2365e1b": [
+    "LauMason/ViEEG",
+    "2365e1b20b8a31ce549a49e24937141ce0c579bf"
+  ],
+  "Visual_EEG_frontier_lite/author_UBP": [
+    "HaitaoWuTJU/Uncertainty-aware-Blur-Prior",
+    "2e513ae085069ab008c4e4337fa9723aa0887ec2"
+  ],
+  "Visual_EEG_frontier_lite/author_AVDE": [
+    "ddicee/avde",
+    "3be06a90ae69932c203bf4ae45d90803d8e752ed"
+  ],
+  "Visual_EEG_frontier_lite/author_LaBraM": [
+    "935963004/LaBraM",
+    "c431221e6cfd23dbfa9950e0180682fb322b0548"
+  ],
+  "Visual_EEG_frontier_lite/author_NeuroBridge": [
+    "feroooooo/NeuroBridge",
+    "637ec781bf8e9fcedd0580f5e4e343fd2f416471"
+  ],
+  "Visual_EEG_frontier_lite/author_ENIGMA_460af4b": [
+    "Alljoined/ENIGMA",
+    "460af4b6a0ca6eee11aeaf35c5431e8e3d55c11a"
+  ],
+  "ExternalRetrievalAudit/genecis": [
+    "facebookresearch/genecis",
+    "0c5c968c01b8ccffcc0990af2b430d21d7a12f49"
+  ],
+  "ExternalRetrievalAudit/openai-clip": [
+    "openai/CLIP",
+    "d05afc436d78f1c48dc0dbf8e5980a9d471f35f6"
+  ]
+}
